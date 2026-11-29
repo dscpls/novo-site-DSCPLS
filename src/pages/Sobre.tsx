@@ -195,7 +195,7 @@ export default function Sobre() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           
           <a
-            href="https://instagram.com/discipulosabanda"
+            href="https://instagram.com/dscplsbnd"
             target="_blank"
             rel="noopener noreferrer"
             className="p-5 border-2 border-[#FFFFFF]/15 bg-[#111111] hover:border-[#00DF59] transition-colors flex items-center justify-between group"
@@ -205,7 +205,7 @@ export default function Sobre() {
                 {t('sobre.net_ig1')}
               </div>
               <div className="font-bold text-lg text-white group-hover:text-[#00DF59] transition-colors">
-                @discipulosabanda
+                @dscplsbnd
               </div>
             </div>
             <ArrowUpRight size={18} className="text-[#E0E0E0]/40 group-hover:text-[#00DF59] transition-colors" />
