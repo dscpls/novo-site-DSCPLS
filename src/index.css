@@ -22,7 +22,7 @@
   --font-title: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-heading: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-sans: 'DSCPLS-Body', 'IBM Plex Mono', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'DSCPLS-Body', 'IBM Plex Mono', ui-monospace, monospace;
+  --font-mono: 'IBM Plex Mono', monospace;
   --font-body: 'DSCPLS-Body', 'IBM Plex Mono', ui-sans-serif, system-ui, sans-serif;
   --bg-noise: url('data:image/svg+xml;utf8,%3CSVG xmlns="http://www.w3.org/2000/svg" width="100" height="100"%3E%3Cfilter id="n"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100" height="100" filter="url(%23n)" opacity="0.08"/%3E%3C/SVG%3E');
 }

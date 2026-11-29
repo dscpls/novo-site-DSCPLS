@@ -5,24 +5,24 @@ import { Plus, Minus } from 'lucide-react';
 
 export default function Faq() {
   const { t } = useLanguage();
-  const [openSection, setOpenSection] = useState<'loja' | 'banda'>('loja');
+  const [openSection, setOpenSection] = useState<'banda' | 'loja'>('banda');
   const [openIndex, setOpenIndex] = useState<number | null>(null);
-
-  const lojaFaqs = Array.from({ length: 10 }).map((_, i) => ({
-    q: t(`faq.loja.q${i + 1}` as any),
-    a: t(`faq.loja.a${i + 1}` as any)
-  }));
 
   const bandaFaqs = Array.from({ length: 10 }).map((_, i) => ({
     q: t(`faq.banda.q${i + 1}` as any),
     a: t(`faq.banda.a${i + 1}` as any)
   }));
 
+  const lojaFaqs = Array.from({ length: 10 }).map((_, i) => ({
+    q: t(`faq.loja.q${i + 1}` as any),
+    a: t(`faq.loja.a${i + 1}` as any)
+  }));
+
   const toggleAccordion = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
   };
 
-  const currentFaqs = openSection === 'loja' ? lojaFaqs : bandaFaqs;
+  const currentFaqs = openSection === 'banda' ? bandaFaqs : lojaFaqs;
 
   return (
     <div className="w-full max-w-4xl mx-auto pb-24 space-y-10">
@@ -37,24 +37,24 @@ export default function Faq() {
       {/* Section Switcher Tabs */}
       <div className="flex items-center gap-2 border-b border-[#FFFFFF]/15 pb-2 font-mono text-xs uppercase">
         <button
-          onClick={() => { setOpenSection('loja'); setOpenIndex(null); }}
+          onClick={() => { setOpenSection('banda'); setOpenIndex(null); }}
           className={`px-4 py-2 border-b-2 transition-all font-bold tracking-wider ${
-            openSection === 'loja'
+            openSection === 'banda'
               ? 'border-[#00DF59] text-[#00DF59] bg-[#00DF59]/5'
               : 'border-transparent text-[#E0E0E0]/60 hover:text-white'
           }`}
         >
-          {t('faq.section.loja')}
+          {t('faq.section.banda')}
         </button>
         <button
-          onClick={() => { setOpenSection('banda'); setOpenIndex(null); }}
+          onClick={() => { setOpenSection('loja'); setOpenIndex(null); }}
           className={`px-4 py-2 border-b-2 transition-all font-bold tracking-wider ${
-            openSection === 'banda'
+            openSection === 'loja'
               ? 'border-[#FFE600] text-[#FFE600] bg-[#FFE600]/5'
               : 'border-transparent text-[#E0E0E0]/60 hover:text-white'
           }`}
         >
-          {t('faq.section.banda')}
+          {t('faq.section.loja')}
         </button>
       </div>
 
@@ -73,7 +73,7 @@ export default function Faq() {
                 aria-expanded={isOpen}
                 className="w-full py-5 text-left flex items-start justify-between gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00DF59]"
               >
-                <h2 className="font-title font-bold text-base sm:text-lg text-white leading-snug">
+                <h2 className="font-sans font-bold text-base sm:text-lg text-white leading-snug">
                   {faq.q}
                 </h2>
                 <div className="shrink-0 mt-0.5 text-[#E0E0E0]/70">
