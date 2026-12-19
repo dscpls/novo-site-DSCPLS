@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Play, ExternalLink, Radio as RadioIcon, ArrowUpRight, ArrowRight } from 'lucide-react';
 import Newsletter from '../components/Newsletter';
+import LixoBrasileiroPromo from '../components/LixoBrasileiroPromo';
 import { useLanguage } from '../contexts/LanguageContext';
 
 function MerchCard({
@@ -70,6 +71,11 @@ export default function Home() {
   return (
     <div className="w-full flex flex-col gap-16 pb-20">
       
+      {/* =========================================================================
+          0. AVISO ANIMADO: LIXO BRASILEIRO (20/12)
+         ========================================================================= */}
+      <LixoBrasileiroPromo />
+
       {/* =========================================================================
           1. DESTAQUE PRINCIPAL: SANTINHO / carta pra alguém do passado
          ========================================================================= */}

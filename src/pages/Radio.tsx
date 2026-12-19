@@ -4,6 +4,7 @@ import { Volume2, VolumeX, MessageSquare, ArrowRight, ArrowUpRight, Play, Pause,
 import { useLanguage } from '../contexts/LanguageContext';
 import AudioVisualizer from '../components/AudioVisualizer';
 import RadioMessageModal from '../components/RadioMessageModal';
+import LixoBrasileiroPromo from '../components/LixoBrasileiroPromo';
 
 // =========================================================================
 // RÁDIO LIXO BRASILEIRO - ROTAÇÃO DE FAIXAS
@@ -279,6 +280,9 @@ export default function Radio() {
       {/* Hidden audio elements */}
       <audio ref={audioRef} src={currentTrack.audioUrl} preload="auto" />
       <audio ref={tagAudioRef} preload="auto" />
+
+      {/* Festive LIXO BRASILEIRO 20/12 Announcement */}
+      <LixoBrasileiroPromo compact />
 
       {/* =========================================================================
           📻 PHYSICAL RADIO CHASSIS

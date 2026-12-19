@@ -286,7 +286,24 @@ export const translations = {
     'news.subscribe': 'INSCREVER',
     'news.success': 'E-mail registrado com sucesso na lista oficial.',
     'news.log_title': 'SUBJ: NOVO LANÇAMENTO DSCPLS',
-    'news.log_body': 'SAUDAÇÕES DO ESTÚDIO.\n\nSE VOCÊ RECEBEU ESTA TRANSMISSÃO, VOCÊ FAZ PARTE DO NÚCLEO.\nTEMOS NOVIDADES EM BREVE. FIQUEM VIVOS.\n\n- H & G'
+    'news.log_body': 'SAUDAÇÕES DO ESTÚDIO.\n\nSE VOCÊ RECEBEU ESTA TRANSMISSÃO, VOCÊ FAZ PARTE DO NÚCLEO.\nTEMOS NOVIDADES EM BREVE. FIQUEM VIVOS.\n\n- H & G',
+
+    // LIXO BRASILEIRO Promo (20/12)
+    'lixo.badge_pre': 'GRANDE LANÇAMENTO · 20/12',
+    'lixo.badge_live': 'CHEGOU O DIA! JÁ ESTÁ NO AR!',
+    'lixo.title': 'LIXO BRASILEIRO',
+    'lixo.desc_pre': 'É OFICIAL! LIXO BRASILEIRO chega dia 20/12! Já faz o seu pre-save agora pra celebrar e ouvir na hora que bater meia-noite!',
+    'lixo.desc_live': 'SOLTA O SOM! LIXO BRASILEIRO finalmente lançou e já está disponível em todas as plataformas! Vem ouvir agora!',
+    'lixo.cta_pre': 'FAZER PRE-SAVE',
+    'lixo.cta_live': 'OUVIR AGORA',
+    'lixo.days': 'DIAS',
+    'lixo.hours': 'HRS',
+    'lixo.mins': 'MIN',
+    'lixo.secs': 'SEG',
+    'lixo.compact_pre': 'LIXO BRASILEIRO LANÇA DIA 20/12!',
+    'lixo.compact_live': 'LIXO BRASILEIRO JÁ LANÇOU!',
+    'lixo.redirecting': 'REDIRECIONANDO PARA O UNITEDMASTERS...',
+    'lixo.redirect_manual': 'Se não abrir automaticamente, clique aqui'
   },
 
   en: {
@@ -574,7 +591,24 @@ export const translations = {
     'news.subscribe': 'SUBSCRIBE',
     'news.success': 'Email successfully registered on the official list.',
     'news.log_title': 'SUBJ: NEW DSCPLS RELEASE',
-    'news.log_body': 'GREETINGS FROM THE STUDIO.\n\nIF YOU RECEIVED THIS TRANSMISSION, YOU ARE PART OF THE INNER CIRCLE.\nMORE NEWS SOON. STAY ALIVE.\n\n- H & G'
+    'news.log_body': 'GREETINGS FROM THE STUDIO.\n\nIF YOU RECEIVED THIS TRANSMISSION, YOU ARE PART OF THE INNER CIRCLE.\nMORE NEWS SOON. STAY ALIVE.\n\n- H & G',
+
+    // LIXO BRASILEIRO Promo (Dec 20)
+    'lixo.badge_pre': 'BIG RELEASE · DEC 20',
+    'lixo.badge_live': 'IT IS HERE! OUT NOW!',
+    'lixo.title': 'LIXO BRASILEIRO',
+    'lixo.desc_pre': 'IT IS OFFICIAL! LIXO BRASILEIRO drops on December 20! Lock in your pre-save now to celebrate and listen the second it hits midnight!',
+    'lixo.desc_live': 'TURN IT UP! LIXO BRASILEIRO is officially out now on all platforms! Come listen right now!',
+    'lixo.cta_pre': 'PRE-SAVE NOW',
+    'lixo.cta_live': 'LISTEN NOW',
+    'lixo.days': 'DAYS',
+    'lixo.hours': 'HRS',
+    'lixo.mins': 'MIN',
+    'lixo.secs': 'SEC',
+    'lixo.compact_pre': 'LIXO BRASILEIRO DROPS DEC 20!',
+    'lixo.compact_live': 'LIXO BRASILEIRO IS OUT NOW!',
+    'lixo.redirecting': 'REDIRECTING TO UNITEDMASTERS...',
+    'lixo.redirect_manual': 'If it does not open automatically, click here'
   },
 
   es: {
@@ -862,6 +896,23 @@ export const translations = {
     'news.subscribe': 'SUSCRIBIRSE',
     'news.success': 'Correo registrado exitosamente en la lista oficial.',
     'news.log_title': 'SUBJ: NUEVO LANZAMIENTO DSCPLS',
-    'news.log_body': 'SALUDOS DESDE EL ESTUDIO.\n\nSI RECIBISTE ESTA TRANSMISIÓN, ERES PARTE DEL NÚCLEO.\nNOVEDADES MUY PRONTO. SIGAN VIVOS.\n\n- H & G'
+    'news.log_body': 'SALUDOS DESDE EL ESTUDIO.\n\nSI RECIBISTE ESTA TRANSMISIÓN, ERES PARTE DEL NÚCLEO.\nNOVEDADES MUY PRONTO. SIGAN VIVOS.\n\n- H & G',
+
+    // LIXO BRASILEIRO Promo (20/12)
+    'lixo.badge_pre': 'GRAN LANZAMIENTO · 20/12',
+    'lixo.badge_live': '¡LLEGÓ EL DÍA! ¡YA DISPONIBLE!',
+    'lixo.title': 'LIXO BRASILEIRO',
+    'lixo.desc_pre': '¡ES OFICIAL! ¡LIXO BRASILEIRO sale el 20/12! ¡Haz tu pre-save ahora para celebrar y escucharlo apenas dé la medianoche!',
+    'lixo.desc_live': '¡SUBE EL VOLUMEN! ¡LIXO BRASILEIRO ya se estrenó y está disponible en todas las plataformas! ¡Escúchalo ahora!',
+    'lixo.cta_pre': 'HACER PRE-SAVE',
+    'lixo.cta_live': 'ESCUCHAR AHORA',
+    'lixo.days': 'DÍAS',
+    'lixo.hours': 'HRS',
+    'lixo.mins': 'MIN',
+    'lixo.secs': 'SEG',
+    'lixo.compact_pre': '¡LIXO BRASILEIRO SALE EL 20/12!',
+    'lixo.compact_live': '¡LIXO BRASILEIRO YA SALIÓ!',
+    'lixo.redirecting': 'REDIRIGIENDO A UNITEDMASTERS...',
+    'lixo.redirect_manual': 'Si no se abre automáticamente, haz clic aquí'
   }
 };
