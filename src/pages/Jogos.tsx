@@ -1,11 +1,13 @@
 import React, { useState, useRef } from 'react';
 import PongGame from '../components/PongGame';
-import BrigasFuteisGame from '../components/BrigasFuteisGame';
+import BrigasFuteisGame, { FightDifficulty, FightMode } from '../components/BrigasFuteisGame';
 import { useLanguage } from '../contexts/LanguageContext';
 
 export default function Jogos() {
   const { t } = useLanguage();
   const [activeGame, setActiveGame] = useState<'pong' | 'aim' | 'fight'>('pong');
+  const [fightMode, setFightMode] = useState<FightMode>('ai');
+  const [fightDifficulty, setFightDifficulty] = useState<FightDifficulty>('medium');
   
   // Aim game state
   const [score, setScore] = useState(0);
@@ -173,17 +175,72 @@ export default function Jogos() {
         {/* GAME 3: BRIGAS FÚTEIS */}
         {activeGame === 'fight' && (
           <div className="space-y-4">
-            <div className="border-b border-[#FFFFFF]/10 pb-3">
-              <h2 className="text-2xl font-black uppercase text-white tracking-tight">
-                Brigas Fúteis
-              </h2>
-              <p className="font-mono text-xs text-[#E0E0E0]/70 mt-1">
-                Henriz (A/D anda, Espaço soco) e Gebriel (Setas anda, Enter soco)
-              </p>
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-[#FFFFFF]/10 pb-3">
+              <div>
+                <h2 className="text-2xl font-black uppercase text-white tracking-tight">
+                  Brigas Fúteis
+                </h2>
+                <p className="font-mono text-xs text-[#E0E0E0]/70 mt-1">
+                  {fightMode === 'ai' ? (
+                    <>
+                      Henriz (<span className="text-[#00DF59] font-bold">A/D · Espaço</span>) vs Gebriel (
+                      <span className="text-[#FFE600] font-bold">{t('jogos.pong.ai_label')}</span>)
+                    </>
+                  ) : (
+                    t('jogos.fight.controls')
+                  )}
+                </p>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2 font-mono text-xs">
+                <div className="flex items-center p-0.5 bg-[#080706] border border-[#FFFFFF]/15 uppercase">
+                  <button
+                    type="button"
+                    onClick={() => setFightMode('ai')}
+                    className={`px-3 py-1.5 transition-colors ${
+                      fightMode === 'ai' ? 'bg-white text-black font-bold' : 'text-[#E0E0E0]/70 hover:text-white'
+                    }`}
+                  >
+                    {t('jogos.pong.mode_ai')}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setFightMode('2p')}
+                    className={`px-3 py-1.5 transition-colors ${
+                      fightMode === '2p' ? 'bg-white text-black font-bold' : 'text-[#E0E0E0]/70 hover:text-white'
+                    }`}
+                  >
+                    {t('jogos.pong.mode_2p')}
+                  </button>
+                </div>
+
+                {fightMode === 'ai' && (
+                  <div className="flex items-center p-0.5 bg-[#080706] border border-[#FFFFFF]/15 uppercase">
+                    {(
+                      [
+                        { id: 'easy', label: t('jogos.pong.easy'), cls: 'bg-[#00DF59] text-black font-bold' },
+                        { id: 'medium', label: t('jogos.pong.medium'), cls: 'bg-[#FFE600] text-black font-bold' },
+                        { id: 'hard', label: t('jogos.pong.hard'), cls: 'bg-[#FF3B30] text-white font-bold' },
+                      ] as const
+                    ).map((d) => (
+                      <button
+                        key={d.id}
+                        type="button"
+                        onClick={() => setFightDifficulty(d.id)}
+                        className={`px-2.5 py-1.5 transition-colors ${
+                          fightDifficulty === d.id ? d.cls : 'text-[#E0E0E0]/70 hover:text-white'
+                        }`}
+                      >
+                        {d.label}
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
 
             <div className="w-full aspect-[16/9] max-h-[480px] bg-[#050505] border border-[#FFFFFF]/15 relative overflow-hidden">
-              <BrigasFuteisGame />
+              <BrigasFuteisGame mode={fightMode} difficulty={fightDifficulty} />
             </div>
           </div>
         )}
