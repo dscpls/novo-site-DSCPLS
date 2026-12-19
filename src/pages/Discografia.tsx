@@ -11,7 +11,6 @@ export interface AlbumItem {
   link: string;
   tracksCount?: number;
   highlight?: boolean;
-  credits?: string;
   ctaLabel?: string;
 }
 
@@ -24,7 +23,6 @@ const albums: AlbumItem[] = [
     cover: "https://i.ibb.co/N6qssnKj/capa-nova-lb.jpg",
     link: "https://unitedmasters.com/m/lixo-brasileiro",
     tracksCount: 18,
-    credits: "Produzido por Henriz, exceto 4 faixas produzidas por Bru Sant. Gebriel também colaborou na produção de algumas faixas.",
     ctaLabel: "PRE-SAVE",
   },
   {
@@ -266,12 +264,6 @@ export default function Discografia() {
                 <h3 className="font-bold text-base sm:text-lg text-white group-hover:text-[#00DF59] transition-colors leading-snug">
                   {item.title}
                 </h3>
-
-                {item.credits && (
-                  <p className="mt-2 text-xs text-[#E0E0E0]/70 font-sans leading-relaxed">
-                    {item.credits}
-                  </p>
-                )}
               </div>
 
               <div className="pt-3 border-t border-[#FFFFFF]/10 flex items-center justify-between font-mono text-[11px] text-[#E0E0E0]/50 uppercase">
