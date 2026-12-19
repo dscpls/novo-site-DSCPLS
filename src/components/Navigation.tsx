@@ -25,6 +25,7 @@ export default function Navigation() {
     { href: 'https://dscpls.shop', label: t('nav.loja'), external: true },
     { to: '/diario', label: t('nav.diario') },
     { to: '/faq', label: t('nav.faq') },
+    { to: '/presskit', label: t('nav.presskit') },
   ];
 
   return (

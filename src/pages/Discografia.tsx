@@ -11,9 +11,22 @@ export interface AlbumItem {
   link: string;
   tracksCount?: number;
   highlight?: boolean;
+  credits?: string;
+  ctaLabel?: string;
 }
 
 const albums: AlbumItem[] = [
+  {
+    title: "LIXO BRASILEIRO",
+    type: "ÁLBUM",
+    year: "2026",
+    releaseDate: "20 de dezembro de 2026",
+    cover: "https://i.ibb.co/N6qssnKj/capa-nova-lb.jpg",
+    link: "https://unitedmasters.com/m/lixo-brasileiro",
+    tracksCount: 18,
+    credits: "Produzido por Henriz, exceto 4 faixas produzidas por Bru Sant. Gebriel também colaborou na produção de algumas faixas.",
+    ctaLabel: "PRE-SAVE",
+  },
   {
     title: "SANTINHO / carta pra alguém do passado",
     type: "SINGLE",
@@ -28,7 +41,7 @@ const albums: AlbumItem[] = [
     title: "BRIGAS FÚTEIS",
     type: "SINGLE",
     year: "2026",
-    releaseDate: "Fevereiro de 2026",
+    releaseDate: "16 de abril de 2026",
     cover: "https://i.imgur.com/lZHQbP4.jpeg",
     link: "https://open.spotify.com/intl-pt/album/7lh4Vx29QbXMNAfUEu2E5y?si=vs4YVpTSRWiPkkL4459I2Q",
     tracksCount: 1,
@@ -40,7 +53,7 @@ const albums: AlbumItem[] = [
     releaseDate: "Janeiro de 2026",
     cover: "https://i.imgur.com/ScuuOEo.png",
     link: "https://open.spotify.com/intl-pt/album/5bAVtGW4hYrVpQ9ALYhPza?si=779N4WK_R7uvCk4Jd49-cQ",
-    tracksCount: 14,
+    tracksCount: 15,
   },
   {
     title: "flores",
@@ -85,7 +98,7 @@ const albums: AlbumItem[] = [
     releaseDate: "Agosto de 2025",
     cover: "https://i.imgur.com/WQuw23g.png",
     link: "https://open.spotify.com/intl-pt/album/45gyNaXtCRSIucznnFi2wp?si=4lqhVrY3QW-flVMQEERPxg",
-    tracksCount: 12,
+    tracksCount: 8,
   },
   {
     title: "BRILHO",
@@ -137,7 +150,7 @@ export default function Discografia() {
                   : 'text-[#E0E0E0]/70 hover:text-white'
               }`}
             >
-              ÁLBUNS (2)
+              ÁLBUNS ({albums.filter(a => a.type === 'ÁLBUM').length})
             </button>
             <button
               onClick={() => setFilter('SINGLE')}
@@ -147,7 +160,7 @@ export default function Discografia() {
                   : 'text-[#E0E0E0]/70 hover:text-white'
               }`}
             >
-              SINGLES (7)
+              SINGLES ({albums.filter(a => a.type === 'SINGLE').length})
             </button>
           </div>
         </div>
@@ -223,6 +236,7 @@ export default function Discografia() {
               <img 
                 src={item.cover}
                 alt={item.title}
+                referrerPolicy="no-referrer"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 onError={(e) => {
                   if (item.cover === '/santinho.png') {
@@ -233,7 +247,7 @@ export default function Discografia() {
               <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4">
                 <span className="bg-[#00DF59] text-black font-mono font-bold text-xs uppercase px-4 py-2 flex items-center gap-1.5 shadow-lg">
                   <Play size={13} fill="black" />
-                  <span>ABRIR NO SPOTIFY</span>
+                  <span>{item.ctaLabel ? `${item.ctaLabel}` : 'ABRIR NO SPOTIFY'}</span>
                   <ArrowUpRight size={13} />
                 </span>
               </div>
@@ -252,12 +266,18 @@ export default function Discografia() {
                 <h3 className="font-bold text-base sm:text-lg text-white group-hover:text-[#00DF59] transition-colors leading-snug">
                   {item.title}
                 </h3>
+
+                {item.credits && (
+                  <p className="mt-2 text-xs text-[#E0E0E0]/70 font-sans leading-relaxed">
+                    {item.credits}
+                  </p>
+                )}
               </div>
 
               <div className="pt-3 border-t border-[#FFFFFF]/10 flex items-center justify-between font-mono text-[11px] text-[#E0E0E0]/50 uppercase">
                 <span>{item.tracksCount ? `${item.tracksCount} ${item.tracksCount === 1 ? 'FAIXA' : 'FAIXAS'}` : 'DISCÍPULOS'}</span>
                 <span className="group-hover:translate-x-1 transition-transform text-[#00DF59]">
-                  SPOTIFY ↗
+                  {item.ctaLabel ? `${item.ctaLabel} ↗` : 'SPOTIFY ↗'}
                 </span>
               </div>
             </div>

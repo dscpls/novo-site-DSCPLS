@@ -12,6 +12,7 @@ import Quiz from './pages/Quiz';
 import Bonus from './pages/Bonus';
 import Faq from './pages/Faq';
 import Presave from './pages/Presave';
+import PressKit from './pages/PressKit';
 import Navigation from './components/Navigation';
 import CrtMode from './components/CrtMode';
 import EasterEggTrigger from './components/EasterEggTrigger';
@@ -35,6 +36,8 @@ function AnimatedRoutes() {
         <Route path="/bonus" element={<Bonus />} />
         <Route path="/faq" element={<Faq />} />
         <Route path="/presave" element={<Presave />} />
+        <Route path="/presskit" element={<PressKit />} />
+        <Route path="/imprensa" element={<PressKit />} />
       </Routes>
     </AnimatePresence>
   );
@@ -102,6 +105,14 @@ function Footer() {
           <span>DISCÍPULOS (DSCPLS)</span>
         </div>
         <div className="flex items-center gap-4 text-[10px] text-[#E0E0E0]/40">
+          <button
+            type="button"
+            onClick={() => navigate('/presskit')}
+            className="hover:text-[#00DF59] transition-colors uppercase"
+          >
+            PRESS KIT
+          </button>
+          <span aria-hidden="true">·</span>
           <span>ALL RIGHTS RESERVED</span>
           <span aria-hidden="true">·</span>
           <span>LIXO BRASILEIRO</span>
